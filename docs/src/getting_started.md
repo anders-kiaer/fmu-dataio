@@ -122,6 +122,13 @@ something simple, such as depth surfaces from the structural model or similar.
 Use one of the examples on the next page to get going, and/or have a look at
 the Drogon tutorial project.
 
+## Optional: Upload scalar responses
+
+If your forward models compute per-realization summary numbers (e.g. a misfit
+score), they can post these to ERT with `fmu.dataio.add_scalar` and have them
+uploaded to Sumo as a table by the `WF_UPLOAD_SCALAR_RESPONSES` post-simulation
+workflow. See [Scalar responses](scalar_responses.md).
+
 ## Continue the setup with Sumo
 
 Your FMU workflow now has basic functionality in place for producing FMU results

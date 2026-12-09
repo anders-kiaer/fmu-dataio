@@ -29,6 +29,7 @@ overview.md
 getting_started.md
 simple_exports/index.md
 custom_exports/index.md
+scalar_responses.md
 ```
 
 ```{toctree}
